@@ -1,0 +1,295 @@
+/* RESET */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+
+body{
+  background:#111;
+  color:white;
+}
+
+/* NAVBAR */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  padding:20px 8%;
+
+  background:black;
+
+  position:fixed;
+  top:0;
+  width:100%;
+
+  z-index:1000;
+}
+
+/* LOGO */
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.logo img{
+  width:70px;
+}
+
+.logo h1{
+  color:red;
+  font-size:24px;
+}
+
+.logo span{
+  color:white;
+}
+
+/* NAV LINKS */
+
+nav ul{
+  display:flex;
+  list-style:none;
+  gap:30px;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:white;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:red;
+}
+
+/* HERO */
+
+.hero{
+
+  height:60vh;
+
+  background:
+
+  linear-gradient(
+    rgba(0,0,0,0.7),
+    rgba(0,0,0,0.7)
+  ),
+
+  url(
+    'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1883&auto=format&fit=crop'
+  );
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+}
+
+/* HERO TEXT */
+
+.overlay h2{
+  font-size:60px;
+  color:red;
+  margin-bottom:20px;
+}
+
+.overlay p{
+  font-size:20px;
+  color:#ddd;
+}
+
+/* ABOUT */
+
+.about{
+
+  padding:100px 8%;
+
+  display:flex;
+  align-items:center;
+  gap:50px;
+
+  flex-wrap:wrap;
+}
+
+/* ABOUT IMAGE */
+
+.about-image{
+  flex:1;
+}
+
+.about-image img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* ABOUT TEXT */
+
+.about-text{
+  flex:1;
+}
+
+.about-text h2{
+  font-size:45px;
+  color:red;
+
+  margin-bottom:20px;
+}
+
+.about-text p{
+  color:#ccc;
+  line-height:1.8;
+
+  margin-bottom:20px;
+}
+
+/* MISSION */
+
+.mission{
+
+  padding:100px 8%;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(300px,1fr));
+
+  gap:30px;
+
+  background:#181818;
+}
+
+/* MISSION CARD */
+
+.mission-card{
+
+  background:#222;
+
+  padding:40px;
+
+  border-radius:10px;
+
+  text-align:center;
+}
+
+.mission-card h2{
+  color:red;
+
+  margin-bottom:20px;
+}
+
+.mission-card p{
+  color:#ccc;
+  line-height:1.7;
+}
+
+/* WHY CHOOSE US */
+
+.choose{
+  padding:100px 8%;
+  text-align:center;
+}
+
+.choose h2{
+  font-size:45px;
+  color:red;
+
+  margin-bottom:60px;
+}
+
+/* CHOOSE BOX */
+
+.choose-box{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+
+  gap:30px;
+}
+
+/* CHOOSE CARD */
+
+.choose-card{
+
+  background:#222;
+
+  padding:50px 20px;
+
+  border-radius:10px;
+
+  transition:0.3s;
+}
+
+.choose-card:hover{
+  background:red;
+  transform:translateY(-10px);
+}
+
+.choose-card h3{
+  font-size:24px;
+}
+
+/* CONTACT */
+
+.contact{
+
+  background:#181818;
+
+  text-align:center;
+
+  padding:100px 8%;
+}
+
+.contact h2{
+  color:red;
+  font-size:45px;
+
+  margin-bottom:20px;
+}
+
+.contact p{
+  color:#ddd;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+
+  background:black;
+
+  text-align:center;
+
+  padding:20px;
+
+  color:#888;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  nav{
+    flex-direction:column;
+    gap:20px;
+  }
+
+  .overlay h2{
+    font-size:40px;
+  }
+
+}
